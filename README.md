@@ -1,3 +1,6 @@
+
+https://github.com/user-attachments/assets/4040c654-9f93-48e0-a2e3-c1ebd869b024
+
 # Multifunction FPGA Digital Watch
 
 A digital watch in SystemVerilog with a clock, stopwatch, countdown timer, alarm, and world time, inspired by Casio digital watches.
